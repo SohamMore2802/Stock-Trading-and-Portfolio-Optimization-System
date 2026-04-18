@@ -51,8 +51,8 @@ The platform is divided into three core components:
 
 1.  **Clone the Repository**
     ```bash
-    git clone https://github.com/YOUR_USERNAME/PBL-II-MP.git
-    cd PBL-II-MP
+    git clone https://github.com/SohamMore2802/Stock-Trading-and-Portfolio-Optimization-System.git
+    cd Stock-Trading-and-Portfolio-Optimization-System
     ```
 
 2.  **Setup Backend**
