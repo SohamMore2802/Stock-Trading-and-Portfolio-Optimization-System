@@ -1,0 +1,37 @@
+.app {
+  background: linear-gradient(135deg, var(--dark-bg) 0%, #1a1a2e 100%);
+  min-height: 100vh;
+  color: var(--text-primary);
+}
+
+main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Container Styles */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+/* Responsive Sections */
+@media (max-width: 768px) {
+  main {
+    padding: 12px;
+  }
+
+  .container {
+    padding: 0 12px;
+  }
+
+  section {
+    margin-bottom: 24px;
+  }
+}

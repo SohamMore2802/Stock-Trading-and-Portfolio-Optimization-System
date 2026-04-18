@@ -1,0 +1,108 @@
+{
+  "portfolio": [
+    {
+      "id": "1a83c534-b4a2-4885-96ab-66e0f7d7019b",
+      "symbol": "AAPL",
+      "quantity": 25,
+      "averageCost": 176.4,
+      "currentPrice": 182.43,
+      "totalValue": 4560.75,
+      "gainLoss": 150.75000000000003,
+      "gainLossPercent": 3.4183673469387763,
+      "sector": "Technology",
+      "dateAdded": "2026-04-08T17:38:21.120Z",
+      "lastUpdated": "2026-04-08T17:38:21.120Z"
+    },
+    {
+      "id": "a5afcd6b-3ffb-4b7e-81a2-b0e1126ff1cf",
+      "symbol": "MSFT",
+      "quantity": 12,
+      "averageCost": 365.2,
+      "currentPrice": 378.91,
+      "totalValue": 4546.92,
+      "gainLoss": 164.52000000000044,
+      "gainLossPercent": 3.7541073384446983,
+      "sector": "Technology",
+      "dateAdded": "2026-04-08T17:38:21.120Z",
+      "lastUpdated": "2026-04-08T17:38:21.120Z"
+    },
+    {
+      "id": "ec93a2b9-58fa-4f85-a80f-87edbf4995bf",
+      "symbol": "JPM",
+      "quantity": 18,
+      "averageCost": 188,
+      "currentPrice": 196.42,
+      "totalValue": 3535.56,
+      "gainLoss": 151.55999999999977,
+      "gainLossPercent": 4.478723404255312,
+      "sector": "Financials",
+      "dateAdded": "2026-04-08T17:38:21.120Z",
+      "lastUpdated": "2026-04-08T17:38:21.120Z"
+    },
+    {
+      "id": "cb84e03f-69f7-4a2e-a7e0-fb97c754533e",
+      "symbol": "JPMC",
+      "quantity": 125,
+      "averageCost": 10,
+      "currentPrice": 10,
+      "totalValue": 1250,
+      "gainLoss": 0,
+      "gainLossPercent": 0,
+      "sector": "Technology",
+      "dateAdded": "2026-04-09T02:38:06.736Z",
+      "lastUpdated": "2026-04-09T02:38:06.736Z"
+    }
+  ],
+  "trades": [
+    {
+      "id": "67f48519-bbb7-478a-8a9b-62c75b523633",
+      "symbol": "AAPL",
+      "side": "BUY",
+      "quantity": 25,
+      "price": 176.4,
+      "totalValue": 4410,
+      "tradeDate": "2026-04-08T17:38:21.120Z",
+      "orderType": "MARKET",
+      "status": "FILLED"
+    },
+    {
+      "id": "cedd8eb5-7c41-4dbb-b95b-2aba0d2acc64",
+      "symbol": "MSFT",
+      "side": "BUY",
+      "quantity": 12,
+      "price": 365.2,
+      "totalValue": 4382.4,
+      "tradeDate": "2026-04-08T17:38:21.120Z",
+      "orderType": "LIMIT",
+      "status": "FILLED"
+    }
+  ],
+  "orders": [
+    {
+      "id": "abe198f7-013f-4d20-9a35-e9cc3bedd733",
+      "symbol": "AAPL",
+      "side": "BUY",
+      "quantity": 25,
+      "price": 176.4,
+      "totalValue": 4410,
+      "orderDate": "2026-04-08T17:38:21.120Z",
+      "orderType": "MARKET",
+      "status": "FILLED"
+    },
+    {
+      "id": "1933956a-2c71-4a79-8cc3-0471d4de5ab5",
+      "symbol": "MSFT",
+      "side": "BUY",
+      "quantity": 12,
+      "price": 365.2,
+      "totalValue": 4382.4,
+      "orderDate": "2026-04-08T17:38:21.120Z",
+      "orderType": "LIMIT",
+      "status": "FILLED"
+    }
+  ],
+  "market_data": [],
+  "performance": [],
+  "risk_metrics": [],
+  "watchlist": []
+}
